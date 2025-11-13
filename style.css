@@ -1,0 +1,55 @@
+body{
+    display: flex;
+    flex-direction: column;
+}
+nav{
+    width: 90%;
+    float: right;
+    background-color: blue;
+    color: white;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+a:acitve{
+    color: yellow;
+}
+a:hover {
+    color: red;
+
+}
+a:visited{
+    color: green;
+}
+.part1>h1{
+    float: left;
+}
+.part1>ul {
+    
+    margin-right: 120px;
+}
+.link:link{
+    color: orange;
+}
+
+.part1>ul>li{
+    display: inline-block;
+    margin-left: 20px;
+    
+
+}
+a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 25px;
+}
+.part2{
+    display: flex;
+     
+}
+.left{
+    width: 70%;
+    justify-content: space-around;
+}
